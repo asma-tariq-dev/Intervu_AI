@@ -1,0 +1,6 @@
+{
+  "name": "IntervuAI",
+  "description": "AI Voice Interview Simulator & Career Improvement Platform with Python Streamlit repository, resume analysis, adaptive difficulty levels, real AI evaluation, 6-week roadmap, and PDF reports.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
